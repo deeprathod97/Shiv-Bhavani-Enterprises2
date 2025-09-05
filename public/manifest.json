@@ -1,0 +1,21 @@
+{
+  "name": "Silica Sand Management System",
+  "short_name": "Sand Manager",
+  "description": "Professional silica sand business management system for Shiv Bhavani Enterprises",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fef7e0",
+  "theme_color": "#f59e0b",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTkyIiBoZWlnaHQ9IjE5MiIgdmlld0JveD0iMCAwIDE5MiAxOTIiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIxOTIiIGhlaWdodD0iMTkyIiByeD0iMzIiIGZpbGw9IiNmNTllMGIiLz4KPHBhdGggZD0iTTk2IDQ4QzEwNC44IDQ4IDExMiA1NS4yIDExMiA2NFY3Mkw5NiA4MEw4MCA3MlY2NEMzMCA1NS4yIDg3LjIgNDggOTYgNDhaIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNMTM2IDk2TDEyMCAxMDRWMTEyTDE0NCAxMjBWMTI4SDE1MlYxMzZIMTQ0VjE0NEgxMzZWMTM2SDEyOFYxMjhIMTM2VjEyMEgxNDRWMTEySDE1MlYxMDRIMTM2Vjk2WiIgZmlsbD0id2hpdGUiLz4KPHA+Cg==",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["business", "finance", "productivity"],
+  "lang": "en",
+  "dir": "ltr"
+}
